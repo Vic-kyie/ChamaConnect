@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "562401686408",
+    "project_id": "chamaconnect-main",
+    "storage_bucket": "chamaconnect-main.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:562401686408:android:7b4b21987640da7f74003d",
+        "android_client_info": {
+          "package_name": "com.muthoka.chamaconnect"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAx17fWr4DYYW5KA_XI3ncQgralOdQ0gdw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
